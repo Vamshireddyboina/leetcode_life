@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-28T06:02:27.896Z",
+  "updatedAt": "2026-11-28T06:02:47.659Z",
   "problems": [
     {
       "frontendId": "26",
@@ -24,6 +24,26 @@
           "path": "https:/github.com/Vamshireddyboina/leetcode_life/0026-remove-duplicates-from-sorted-array/0026-remove-duplicates-from-sorted-array.py",
           "sha": "2ffb07fbf8f3a3355e25c2e617260b8c269dad2f",
           "lastSyncedAt": "2026-11-28T06:01:39.966Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "75",
+      "title": "Sort Colors",
+      "slug": "sort-colors",
+      "problemName": "0075-sort-colors",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-colors/",
+      "folderPath": "https:/github.com/Vamshireddyboina/leetcode_life/0075-sort-colors/",
+      "readmePath": "https:/github.com/Vamshireddyboina/leetcode_life/0075-sort-colors/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0075-sort-colors.py",
+          "path": "https:/github.com/Vamshireddyboina/leetcode_life/0075-sort-colors/0075-sort-colors.py",
+          "sha": "ea0e82bf14ead2501af2bed7e9665d395570b40f",
+          "lastSyncedAt": "2026-11-28T06:02:47.659Z"
         }
       ]
     },
