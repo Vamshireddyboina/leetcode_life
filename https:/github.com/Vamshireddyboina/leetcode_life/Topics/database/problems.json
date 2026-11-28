@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-11-28T06:04:40.608Z",
+  "updatedAt": "2026-11-28T06:04:45.728Z",
   "problems": [
     {
       "frontendId": "175",
@@ -124,6 +124,26 @@
           "path": "https:/github.com/Vamshireddyboina/leetcode_life/0608-tree-node/0608-tree-node.sql",
           "sha": "7bf37e459f0ec5ceec4ddc48097d84600a6ddeca",
           "lastSyncedAt": "2026-11-28T06:04:24.500Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "619",
+      "title": "Biggest Single Number",
+      "slug": "biggest-single-number",
+      "problemName": "0619-biggest-single-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/biggest-single-number/",
+      "folderPath": "https:/github.com/Vamshireddyboina/leetcode_life/0619-biggest-single-number/",
+      "readmePath": "https:/github.com/Vamshireddyboina/leetcode_life/0619-biggest-single-number/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "0619-biggest-single-number.sql",
+          "path": "https:/github.com/Vamshireddyboina/leetcode_life/0619-biggest-single-number/0619-biggest-single-number.sql",
+          "sha": "da5291a40d9228c6e9e076a4e980b8deae7e5913",
+          "lastSyncedAt": "2026-11-28T06:04:45.728Z"
         }
       ]
     },
