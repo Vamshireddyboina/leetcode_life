@@ -5,8 +5,28 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-11-28T06:01:53.895Z",
+  "updatedAt": "2026-11-28T06:02:02.826Z",
   "problems": [
+    {
+      "frontendId": "349",
+      "title": "Intersection of Two Arrays",
+      "slug": "intersection-of-two-arrays",
+      "problemName": "0349-intersection-of-two-arrays",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/intersection-of-two-arrays/",
+      "folderPath": "https:/github.com/Vamshireddyboina/leetcode_life/0349-intersection-of-two-arrays/",
+      "readmePath": "https:/github.com/Vamshireddyboina/leetcode_life/0349-intersection-of-two-arrays/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0349-intersection-of-two-arrays.py",
+          "path": "https:/github.com/Vamshireddyboina/leetcode_life/0349-intersection-of-two-arrays/0349-intersection-of-two-arrays.py",
+          "sha": "2fc1e6999304f7afdb6ac430018e909e6ab52597",
+          "lastSyncedAt": "2026-11-28T06:02:02.826Z"
+        }
+      ]
+    },
     {
       "frontendId": "2729",
       "title": "Check if The Number is Fascinating",
