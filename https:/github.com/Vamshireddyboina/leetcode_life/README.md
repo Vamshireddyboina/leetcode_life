@@ -5,13 +5,13 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 37 | 28 | 9 | 0 |
+| 38 | 28 | 10 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 0 days | 2 days | 12 |
+| 1 days | 2 days | 13 |
 
 | Date | Problems |
 | --- | ---: |
@@ -27,16 +27,17 @@ Contains topicwise list of solved problems.
 | 2026-11-19 | 3 |
 | 2026-11-23 | 4 |
 | 2026-11-25 | 1 |
+| 2026-11-28 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Database | 20 | 54% |
-| Array | 12 | 32% |
-| Hash Table | 7 | 19% |
-| Sorting | 7 | 19% |
-| Two Pointers | 7 | 19% |
+| Database | 20 | 53% |
+| Array | 13 | 34% |
+| Two Pointers | 8 | 21% |
+| Hash Table | 7 | 18% |
+| Sorting | 7 | 18% |
 | Math | 3 | 8% |
 | String | 3 | 8% |
 | Binary Search | 2 | 5% |
@@ -47,7 +48,7 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 12 |
+| [Array](Topics/array/) | 13 |
 | [Binary Search](Topics/binary-search/) | 2 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Bubble Sort](Topics/bubble-sort/) | 2 |
@@ -55,11 +56,12 @@ Contains topicwise list of solved problems.
 | [Counting Sort](Topics/counting-sort/) | 1 |
 | [Database](Topics/database/) | 20 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 1 |
+| [Greedy](Topics/greedy/) | 1 |
 | [Hash Table](Topics/hash-table/) | 7 |
 | [Math](Topics/math/) | 3 |
 | [Quicksort](Topics/quicksort/) | 1 |
 | [Recursion](Topics/recursion/) | 1 |
 | [Sorting](Topics/sorting/) | 7 |
 | [String](Topics/string/) | 3 |
-| [Two Pointers](Topics/two-pointers/) | 7 |
+| [Two Pointers](Topics/two-pointers/) | 8 |
 <!---LeetHub Summary End-->
