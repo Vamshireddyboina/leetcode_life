@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "string",
+    "name": "String",
+    "tagId": "10"
+  },
+  "updatedAt": "2026-11-28T06:03:48.174Z",
+  "problems": [
+    {
+      "frontendId": "500",
+      "title": "Keyboard Row",
+      "slug": "keyboard-row",
+      "problemName": "0500-keyboard-row",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/keyboard-row/",
+      "folderPath": "https:/github.com/Vamshireddyboina/leetcode_life/0500-keyboard-row/",
+      "readmePath": "https:/github.com/Vamshireddyboina/leetcode_life/0500-keyboard-row/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0500-keyboard-row.py",
+          "path": "https:/github.com/Vamshireddyboina/leetcode_life/0500-keyboard-row/0500-keyboard-row.py",
+          "sha": "d4ad4efa3be5b49b1d7f4e3e7883b75c15dcff73",
+          "lastSyncedAt": "2026-11-28T06:03:48.174Z"
+        }
+      ]
+    }
+  ]
+}
