@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-11-28T06:05:33.451Z",
+  "updatedAt": "2026-11-28T06:05:38.568Z",
   "problems": [
     {
       "frontendId": "175",
@@ -164,6 +164,26 @@
           "path": "https:/github.com/Vamshireddyboina/leetcode_life/0584-find-customer-referee/0584-find-customer-referee.sql",
           "sha": "3a0323b0394c871d8ba218bb604840e14e7c963e",
           "lastSyncedAt": "2026-11-28T06:05:33.451Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "595",
+      "title": "Big Countries",
+      "slug": "big-countries",
+      "problemName": "0595-big-countries",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/big-countries/",
+      "folderPath": "https:/github.com/Vamshireddyboina/leetcode_life/0595-big-countries/",
+      "readmePath": "https:/github.com/Vamshireddyboina/leetcode_life/0595-big-countries/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "0595-big-countries.sql",
+          "path": "https:/github.com/Vamshireddyboina/leetcode_life/0595-big-countries/0595-big-countries.sql",
+          "sha": "c7b7238fdd078761279d0ecd863ecd32a48d385f",
+          "lastSyncedAt": "2026-11-28T06:05:38.568Z"
         }
       ]
     },
