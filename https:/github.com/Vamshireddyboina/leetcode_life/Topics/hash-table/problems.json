@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-11-28T06:03:48.174Z",
+  "updatedAt": "2026-11-28T06:04:06.202Z",
   "problems": [
     {
       "frontendId": "1",
@@ -64,6 +64,26 @@
           "path": "https:/github.com/Vamshireddyboina/leetcode_life/0217-contains-duplicate/0217-contains-duplicate.py",
           "sha": "ea456bbce85c45a52568e1696afe173237ddc6c7",
           "lastSyncedAt": "2026-11-28T06:03:39.062Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "242",
+      "title": "Valid Anagram",
+      "slug": "valid-anagram",
+      "problemName": "0242-valid-anagram",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-anagram/",
+      "folderPath": "https:/github.com/Vamshireddyboina/leetcode_life/0242-valid-anagram/",
+      "readmePath": "https:/github.com/Vamshireddyboina/leetcode_life/0242-valid-anagram/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0242-valid-anagram.py",
+          "path": "https:/github.com/Vamshireddyboina/leetcode_life/0242-valid-anagram/0242-valid-anagram.py",
+          "sha": "b3712a6a989e0086daf08ab58e5c161ba039e381",
+          "lastSyncedAt": "2026-11-28T06:04:06.202Z"
         }
       ]
     },
