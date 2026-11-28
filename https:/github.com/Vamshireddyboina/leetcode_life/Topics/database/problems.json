@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-11-28T06:04:14.084Z",
+  "updatedAt": "2026-11-28T06:04:19.409Z",
   "problems": [
     {
       "frontendId": "175",
@@ -24,6 +24,26 @@
           "path": "https:/github.com/Vamshireddyboina/leetcode_life/0175-combine-two-tables/0175-combine-two-tables.sql",
           "sha": "ce20ba064b8e3e173911eeb36cf50bc2f0f2e5af",
           "lastSyncedAt": "2026-11-28T06:03:33.740Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "176",
+      "title": "Second Highest Salary",
+      "slug": "second-highest-salary",
+      "problemName": "0176-second-highest-salary",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/second-highest-salary/",
+      "folderPath": "https:/github.com/Vamshireddyboina/leetcode_life/0176-second-highest-salary/",
+      "readmePath": "https:/github.com/Vamshireddyboina/leetcode_life/0176-second-highest-salary/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "0176-second-highest-salary.sql",
+          "path": "https:/github.com/Vamshireddyboina/leetcode_life/0176-second-highest-salary/0176-second-highest-salary.sql",
+          "sha": "8973d86ffa63b1ad2329494231d69bbec4899513",
+          "lastSyncedAt": "2026-11-28T06:04:19.409Z"
         }
       ]
     },
