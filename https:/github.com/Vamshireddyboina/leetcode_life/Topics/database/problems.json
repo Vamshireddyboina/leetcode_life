@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-11-28T06:04:55.968Z",
+  "updatedAt": "2026-11-28T06:05:00.698Z",
   "problems": [
     {
       "frontendId": "175",
@@ -84,6 +84,26 @@
           "path": "https:/github.com/Vamshireddyboina/leetcode_life/0181-employees-earning-more-than-their-managers/0181-employees-earning-more-than-their-managers.sql",
           "sha": "f91d825630c1f029e066c51fe5e8ed074536ab5c",
           "lastSyncedAt": "2026-11-28T06:03:23.504Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "182",
+      "title": "Duplicate Emails",
+      "slug": "duplicate-emails",
+      "problemName": "0182-duplicate-emails",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/duplicate-emails/",
+      "folderPath": "https:/github.com/Vamshireddyboina/leetcode_life/0182-duplicate-emails/",
+      "readmePath": "https:/github.com/Vamshireddyboina/leetcode_life/0182-duplicate-emails/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "0182-duplicate-emails.sql",
+          "path": "https:/github.com/Vamshireddyboina/leetcode_life/0182-duplicate-emails/0182-duplicate-emails.sql",
+          "sha": "fb626fb0f4bb701486602552f07d0cf70ba250e3",
+          "lastSyncedAt": "2026-11-28T06:05:00.698Z"
         }
       ]
     },
