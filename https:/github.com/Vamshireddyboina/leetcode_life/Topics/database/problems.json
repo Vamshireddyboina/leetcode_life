@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-11-28T06:04:35.883Z",
+  "updatedAt": "2026-11-28T06:04:40.608Z",
   "problems": [
     {
       "frontendId": "175",
@@ -144,6 +144,26 @@
           "path": "https:/github.com/Vamshireddyboina/leetcode_life/0627-swap-sex-of-employees/0627-swap-sex-of-employees.sql",
           "sha": "82e9cc93eafece1571bb9fa7805294919bdc89c2",
           "lastSyncedAt": "2026-11-28T06:03:16.480Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1045",
+      "title": "Customers Who Bought All Products",
+      "slug": "customers-who-bought-all-products",
+      "problemName": "1045-customers-who-bought-all-products",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/customers-who-bought-all-products/",
+      "folderPath": "https:/github.com/Vamshireddyboina/leetcode_life/1045-customers-who-bought-all-products/",
+      "readmePath": "https:/github.com/Vamshireddyboina/leetcode_life/1045-customers-who-bought-all-products/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "1045-customers-who-bought-all-products.sql",
+          "path": "https:/github.com/Vamshireddyboina/leetcode_life/1045-customers-who-bought-all-products/1045-customers-who-bought-all-products.sql",
+          "sha": "217fd1fcb593163872c2813f5a1be642d299d4fc",
+          "lastSyncedAt": "2026-11-28T06:04:40.608Z"
         }
       ]
     },
