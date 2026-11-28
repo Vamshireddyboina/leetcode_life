@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-11-28T06:01:14.375Z",
+  "updatedAt": "2026-11-28T06:01:28.810Z",
   "problems": [
     {
       "frontendId": "167",
@@ -24,6 +24,26 @@
           "path": "https:/github.com/Vamshireddyboina/leetcode_life/0167-two-sum-ii-input-array-is-sorted/0167-two-sum-ii-input-array-is-sorted.py",
           "sha": "1b39a50be9d3d36c22529f688d06c952b2c74c6e",
           "lastSyncedAt": "2026-11-28T06:01:14.375Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "977",
+      "title": "Squares of a Sorted Array",
+      "slug": "squares-of-a-sorted-array",
+      "problemName": "0977-squares-of-a-sorted-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/squares-of-a-sorted-array/",
+      "folderPath": "https:/github.com/Vamshireddyboina/leetcode_life/0977-squares-of-a-sorted-array/",
+      "readmePath": "https:/github.com/Vamshireddyboina/leetcode_life/0977-squares-of-a-sorted-array/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0977-squares-of-a-sorted-array.py",
+          "path": "https:/github.com/Vamshireddyboina/leetcode_life/0977-squares-of-a-sorted-array/0977-squares-of-a-sorted-array.py",
+          "sha": "ba1527bd775b9eb9e4302d1ad6be9145047e7bcf",
+          "lastSyncedAt": "2026-11-28T06:01:28.810Z"
         }
       ]
     }
