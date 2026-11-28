@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-11-28T06:05:22.047Z",
+  "updatedAt": "2026-11-28T06:05:27.512Z",
   "problems": [
     {
       "frontendId": "175",
@@ -144,6 +144,26 @@
           "path": "https:/github.com/Vamshireddyboina/leetcode_life/0184-department-highest-salary/0184-department-highest-salary.sql",
           "sha": "46fc2718a3472bc5fb232224bb6bb390498e01ac",
           "lastSyncedAt": "2026-11-28T06:03:28.924Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "596",
+      "title": "Classes With at Least 5 Students",
+      "slug": "classes-with-at-least-5-students",
+      "problemName": "0596-classes-with-at-least-5-students",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/classes-with-at-least-5-students/",
+      "folderPath": "https:/github.com/Vamshireddyboina/leetcode_life/0596-classes-with-at-least-5-students/",
+      "readmePath": "https:/github.com/Vamshireddyboina/leetcode_life/0596-classes-with-at-least-5-students/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "0596-classes-with-at-least-5-students.sql",
+          "path": "https:/github.com/Vamshireddyboina/leetcode_life/0596-classes-with-at-least-5-students/0596-classes-with-at-least-5-students.sql",
+          "sha": "ed3f4c8d93cf27e21bcfabc1aea853cbc960d162",
+          "lastSyncedAt": "2026-11-28T06:05:27.512Z"
         }
       ]
     },
