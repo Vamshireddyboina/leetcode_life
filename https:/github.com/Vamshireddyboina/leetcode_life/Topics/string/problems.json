@@ -5,8 +5,28 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-11-28T06:03:48.174Z",
+  "updatedAt": "2026-11-28T06:03:58.518Z",
   "problems": [
+    {
+      "frontendId": "125",
+      "title": "Valid Palindrome",
+      "slug": "valid-palindrome",
+      "problemName": "0125-valid-palindrome",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-palindrome/",
+      "folderPath": "https:/github.com/Vamshireddyboina/leetcode_life/0125-valid-palindrome/",
+      "readmePath": "https:/github.com/Vamshireddyboina/leetcode_life/0125-valid-palindrome/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0125-valid-palindrome.py",
+          "path": "https:/github.com/Vamshireddyboina/leetcode_life/0125-valid-palindrome/0125-valid-palindrome.py",
+          "sha": "53fbf8c38c3cb6e68b67690bb3b5500975adc2ab",
+          "lastSyncedAt": "2026-11-28T06:03:58.518Z"
+        }
+      ]
+    },
     {
       "frontendId": "500",
       "title": "Keyboard Row",
