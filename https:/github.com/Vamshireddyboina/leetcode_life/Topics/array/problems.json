@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-28T06:03:48.174Z",
+  "updatedAt": "2026-11-28T06:20:55.461Z",
   "problems": [
     {
       "frontendId": "1",
@@ -24,6 +24,26 @@
           "path": "https:/github.com/Vamshireddyboina/leetcode_life/0001-two-sum/0001-two-sum.py",
           "sha": "63d5166196e1f0c61501a5f87ea69aa4d905fd75",
           "lastSyncedAt": "2026-11-28T06:03:08.549Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "11",
+      "title": "Container With Most Water",
+      "slug": "container-with-most-water",
+      "problemName": "0011-container-with-most-water",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/container-with-most-water/",
+      "folderPath": "https:/github.com/Vamshireddyboina/leetcode_life/0011-container-with-most-water/",
+      "readmePath": "https:/github.com/Vamshireddyboina/leetcode_life/0011-container-with-most-water/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0011-container-with-most-water.py",
+          "path": "https:/github.com/Vamshireddyboina/leetcode_life/0011-container-with-most-water/0011-container-with-most-water.py",
+          "sha": "be108083f624d27ceef2fff4b3e3e24b7ad707ee",
+          "lastSyncedAt": "2026-11-28T06:20:55.461Z"
         }
       ]
     },
