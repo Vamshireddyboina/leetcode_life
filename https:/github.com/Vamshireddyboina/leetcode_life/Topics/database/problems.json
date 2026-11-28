@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-11-28T06:04:24.500Z",
+  "updatedAt": "2026-11-28T06:04:30.775Z",
   "problems": [
     {
       "frontendId": "175",
@@ -144,6 +144,26 @@
           "path": "https:/github.com/Vamshireddyboina/leetcode_life/0627-swap-sex-of-employees/0627-swap-sex-of-employees.sql",
           "sha": "82e9cc93eafece1571bb9fa7805294919bdc89c2",
           "lastSyncedAt": "2026-11-28T06:03:16.480Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1484",
+      "title": "Group Sold Products By The Date",
+      "slug": "group-sold-products-by-the-date",
+      "problemName": "1484-group-sold-products-by-the-date",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/group-sold-products-by-the-date/",
+      "folderPath": "https:/github.com/Vamshireddyboina/leetcode_life/1484-group-sold-products-by-the-date/",
+      "readmePath": "https:/github.com/Vamshireddyboina/leetcode_life/1484-group-sold-products-by-the-date/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "1484-group-sold-products-by-the-date.sql",
+          "path": "https:/github.com/Vamshireddyboina/leetcode_life/1484-group-sold-products-by-the-date/1484-group-sold-products-by-the-date.sql",
+          "sha": "1dd700499172aee239c72f17e7e7da43a604de08",
+          "lastSyncedAt": "2026-11-28T06:04:30.775Z"
         }
       ]
     }
