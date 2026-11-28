@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-28T06:02:47.659Z",
+  "updatedAt": "2026-11-28T06:03:03.491Z",
   "problems": [
     {
       "frontendId": "26",
@@ -164,6 +164,26 @@
           "path": "https:/github.com/Vamshireddyboina/leetcode_life/1051-height-checker/1051-height-checker.py",
           "sha": "0ec0705dfcc7daaeff6428ed58635558779fe3e5",
           "lastSyncedAt": "2026-11-28T06:02:15.281Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1752",
+      "title": "Check if Array Is Sorted and Rotated",
+      "slug": "check-if-array-is-sorted-and-rotated",
+      "problemName": "1752-check-if-array-is-sorted-and-rotated",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/check-if-array-is-sorted-and-rotated/",
+      "folderPath": "https:/github.com/Vamshireddyboina/leetcode_life/1752-check-if-array-is-sorted-and-rotated/",
+      "readmePath": "https:/github.com/Vamshireddyboina/leetcode_life/1752-check-if-array-is-sorted-and-rotated/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1752-check-if-array-is-sorted-and-rotated.py",
+          "path": "https:/github.com/Vamshireddyboina/leetcode_life/1752-check-if-array-is-sorted-and-rotated/1752-check-if-array-is-sorted-and-rotated.py",
+          "sha": "16d5b04d409df8787493efa32fe23db2fb21863b",
+          "lastSyncedAt": "2026-11-28T06:03:03.491Z"
         }
       ]
     }
