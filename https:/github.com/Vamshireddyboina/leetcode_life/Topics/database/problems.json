@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-11-28T06:05:06.515Z",
+  "updatedAt": "2026-11-28T06:05:11.408Z",
   "problems": [
     {
       "frontendId": "175",
@@ -204,6 +204,26 @@
           "path": "https:/github.com/Vamshireddyboina/leetcode_life/0619-biggest-single-number/0619-biggest-single-number.sql",
           "sha": "da5291a40d9228c6e9e076a4e980b8deae7e5913",
           "lastSyncedAt": "2026-11-28T06:04:45.728Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "620",
+      "title": "Not Boring Movies",
+      "slug": "not-boring-movies",
+      "problemName": "0620-not-boring-movies",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/not-boring-movies/",
+      "folderPath": "https:/github.com/Vamshireddyboina/leetcode_life/0620-not-boring-movies/",
+      "readmePath": "https:/github.com/Vamshireddyboina/leetcode_life/0620-not-boring-movies/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "0620-not-boring-movies.sql",
+          "path": "https:/github.com/Vamshireddyboina/leetcode_life/0620-not-boring-movies/0620-not-boring-movies.sql",
+          "sha": "b6b0b41d2cdf04c305a1c8dc444a15920f114371",
+          "lastSyncedAt": "2026-11-28T06:05:11.408Z"
         }
       ]
     },
