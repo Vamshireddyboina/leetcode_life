@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-11-28T06:01:03.204Z",
+  "updatedAt": "2026-11-28T06:01:53.895Z",
   "problems": [
     {
       "frontendId": "50",
@@ -24,6 +24,26 @@
           "path": "https:/github.com/Vamshireddyboina/leetcode_life/0050-powx-n/0050-powx-n.py",
           "sha": "7231a976491600128df0d1d7beef6baf4c5493fb",
           "lastSyncedAt": "2026-11-28T06:01:03.204Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2729",
+      "title": "Check if The Number is Fascinating",
+      "slug": "check-if-the-number-is-fascinating",
+      "problemName": "2729-check-if-the-number-is-fascinating",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/check-if-the-number-is-fascinating/",
+      "folderPath": "https:/github.com/Vamshireddyboina/leetcode_life/2729-check-if-the-number-is-fascinating/",
+      "readmePath": "https:/github.com/Vamshireddyboina/leetcode_life/2729-check-if-the-number-is-fascinating/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2729-check-if-the-number-is-fascinating.py",
+          "path": "https:/github.com/Vamshireddyboina/leetcode_life/2729-check-if-the-number-is-fascinating/2729-check-if-the-number-is-fascinating.py",
+          "sha": "aa948a2d26633f52f091ccbaadbefb566a73ead4",
+          "lastSyncedAt": "2026-11-28T06:01:53.895Z"
         }
       ]
     }
