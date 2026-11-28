@@ -5,8 +5,28 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-28T06:03:03.491Z",
+  "updatedAt": "2026-11-28T06:03:08.549Z",
   "problems": [
+    {
+      "frontendId": "1",
+      "title": "Two Sum",
+      "slug": "two-sum",
+      "problemName": "0001-two-sum",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/two-sum/",
+      "folderPath": "https:/github.com/Vamshireddyboina/leetcode_life/0001-two-sum/",
+      "readmePath": "https:/github.com/Vamshireddyboina/leetcode_life/0001-two-sum/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0001-two-sum.py",
+          "path": "https:/github.com/Vamshireddyboina/leetcode_life/0001-two-sum/0001-two-sum.py",
+          "sha": "63d5166196e1f0c61501a5f87ea69aa4d905fd75",
+          "lastSyncedAt": "2026-11-28T06:03:08.549Z"
+        }
+      ]
+    },
     {
       "frontendId": "26",
       "title": "Remove Duplicates from Sorted Array",
