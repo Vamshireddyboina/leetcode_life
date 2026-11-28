@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-11-28T06:05:27.512Z",
+  "updatedAt": "2026-11-28T06:05:33.451Z",
   "problems": [
     {
       "frontendId": "175",
@@ -144,6 +144,26 @@
           "path": "https:/github.com/Vamshireddyboina/leetcode_life/0184-department-highest-salary/0184-department-highest-salary.sql",
           "sha": "46fc2718a3472bc5fb232224bb6bb390498e01ac",
           "lastSyncedAt": "2026-11-28T06:03:28.924Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "584",
+      "title": "Find Customer Referee",
+      "slug": "find-customer-referee",
+      "problemName": "0584-find-customer-referee",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-customer-referee/",
+      "folderPath": "https:/github.com/Vamshireddyboina/leetcode_life/0584-find-customer-referee/",
+      "readmePath": "https:/github.com/Vamshireddyboina/leetcode_life/0584-find-customer-referee/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "0584-find-customer-referee.sql",
+          "path": "https:/github.com/Vamshireddyboina/leetcode_life/0584-find-customer-referee/0584-find-customer-referee.sql",
+          "sha": "3a0323b0394c871d8ba218bb604840e14e7c963e",
+          "lastSyncedAt": "2026-11-28T06:05:33.451Z"
         }
       ]
     },
