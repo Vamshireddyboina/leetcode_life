@@ -5,8 +5,28 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-11-28T06:03:16.480Z",
+  "updatedAt": "2026-11-28T06:03:23.504Z",
   "problems": [
+    {
+      "frontendId": "181",
+      "title": "Employees Earning More Than Their Managers",
+      "slug": "employees-earning-more-than-their-managers",
+      "problemName": "0181-employees-earning-more-than-their-managers",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/employees-earning-more-than-their-managers/",
+      "folderPath": "https:/github.com/Vamshireddyboina/leetcode_life/0181-employees-earning-more-than-their-managers/",
+      "readmePath": "https:/github.com/Vamshireddyboina/leetcode_life/0181-employees-earning-more-than-their-managers/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "0181-employees-earning-more-than-their-managers.sql",
+          "path": "https:/github.com/Vamshireddyboina/leetcode_life/0181-employees-earning-more-than-their-managers/0181-employees-earning-more-than-their-managers.sql",
+          "sha": "f91d825630c1f029e066c51fe5e8ed074536ab5c",
+          "lastSyncedAt": "2026-11-28T06:03:23.504Z"
+        }
+      ]
+    },
     {
       "frontendId": "627",
       "title": "Swap Sex of Employees",
