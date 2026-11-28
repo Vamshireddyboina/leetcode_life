@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-11-28T06:03:23.504Z",
+  "updatedAt": "2026-11-28T06:03:28.924Z",
   "problems": [
     {
       "frontendId": "181",
@@ -24,6 +24,26 @@
           "path": "https:/github.com/Vamshireddyboina/leetcode_life/0181-employees-earning-more-than-their-managers/0181-employees-earning-more-than-their-managers.sql",
           "sha": "f91d825630c1f029e066c51fe5e8ed074536ab5c",
           "lastSyncedAt": "2026-11-28T06:03:23.504Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "184",
+      "title": "Department Highest Salary",
+      "slug": "department-highest-salary",
+      "problemName": "0184-department-highest-salary",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/department-highest-salary/",
+      "folderPath": "https:/github.com/Vamshireddyboina/leetcode_life/0184-department-highest-salary/",
+      "readmePath": "https:/github.com/Vamshireddyboina/leetcode_life/0184-department-highest-salary/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "0184-department-highest-salary.sql",
+          "path": "https:/github.com/Vamshireddyboina/leetcode_life/0184-department-highest-salary/0184-department-highest-salary.sql",
+          "sha": "46fc2718a3472bc5fb232224bb6bb390498e01ac",
+          "lastSyncedAt": "2026-11-28T06:03:28.924Z"
         }
       ]
     },
