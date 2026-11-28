@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-11-28T06:04:30.775Z",
+  "updatedAt": "2026-11-28T06:04:35.883Z",
   "problems": [
     {
       "frontendId": "175",
@@ -144,6 +144,26 @@
           "path": "https:/github.com/Vamshireddyboina/leetcode_life/0627-swap-sex-of-employees/0627-swap-sex-of-employees.sql",
           "sha": "82e9cc93eafece1571bb9fa7805294919bdc89c2",
           "lastSyncedAt": "2026-11-28T06:03:16.480Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1050",
+      "title": "Actors and Directors Who Cooperated At Least Three Times",
+      "slug": "actors-and-directors-who-cooperated-at-least-three-times",
+      "problemName": "1050-actors-and-directors-who-cooperated-at-least-three-times",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/actors-and-directors-who-cooperated-at-least-three-times/",
+      "folderPath": "https:/github.com/Vamshireddyboina/leetcode_life/1050-actors-and-directors-who-cooperated-at-least-three-times/",
+      "readmePath": "https:/github.com/Vamshireddyboina/leetcode_life/1050-actors-and-directors-who-cooperated-at-least-three-times/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "1050-actors-and-directors-who-cooperated-at-least-three-times.sql",
+          "path": "https:/github.com/Vamshireddyboina/leetcode_life/1050-actors-and-directors-who-cooperated-at-least-three-times/1050-actors-and-directors-who-cooperated-at-least-three-times.sql",
+          "sha": "3a2fdcb95a97ef5432f18f549a6244b73446b383",
+          "lastSyncedAt": "2026-11-28T06:04:35.883Z"
         }
       ]
     },
