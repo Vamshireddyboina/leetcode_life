@@ -5,8 +5,28 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-28T06:01:28.810Z",
+  "updatedAt": "2026-11-28T06:01:39.966Z",
   "problems": [
+    {
+      "frontendId": "26",
+      "title": "Remove Duplicates from Sorted Array",
+      "slug": "remove-duplicates-from-sorted-array",
+      "problemName": "0026-remove-duplicates-from-sorted-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/remove-duplicates-from-sorted-array/",
+      "folderPath": "https:/github.com/Vamshireddyboina/leetcode_life/0026-remove-duplicates-from-sorted-array/",
+      "readmePath": "https:/github.com/Vamshireddyboina/leetcode_life/0026-remove-duplicates-from-sorted-array/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0026-remove-duplicates-from-sorted-array.py",
+          "path": "https:/github.com/Vamshireddyboina/leetcode_life/0026-remove-duplicates-from-sorted-array/0026-remove-duplicates-from-sorted-array.py",
+          "sha": "2ffb07fbf8f3a3355e25c2e617260b8c269dad2f",
+          "lastSyncedAt": "2026-11-28T06:01:39.966Z"
+        }
+      ]
+    },
     {
       "frontendId": "167",
       "title": "Two Sum II - Input Array Is Sorted",
