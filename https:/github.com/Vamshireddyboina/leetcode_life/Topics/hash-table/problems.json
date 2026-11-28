@@ -5,8 +5,28 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-11-28T06:02:02.826Z",
+  "updatedAt": "2026-11-28T06:02:27.896Z",
   "problems": [
+    {
+      "frontendId": "169",
+      "title": "Majority Element",
+      "slug": "majority-element",
+      "problemName": "0169-majority-element",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/majority-element/",
+      "folderPath": "https:/github.com/Vamshireddyboina/leetcode_life/0169-majority-element/",
+      "readmePath": "https:/github.com/Vamshireddyboina/leetcode_life/0169-majority-element/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0169-majority-element.py",
+          "path": "https:/github.com/Vamshireddyboina/leetcode_life/0169-majority-element/0169-majority-element.py",
+          "sha": "d6318454c1886886287c03e831fbbcf527f88e50",
+          "lastSyncedAt": "2026-11-28T06:02:27.896Z"
+        }
+      ]
+    },
     {
       "frontendId": "349",
       "title": "Intersection of Two Arrays",
