@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-11-28T06:04:19.409Z",
+  "updatedAt": "2026-11-28T06:04:24.500Z",
   "problems": [
     {
       "frontendId": "175",
@@ -104,6 +104,26 @@
           "path": "https:/github.com/Vamshireddyboina/leetcode_life/0184-department-highest-salary/0184-department-highest-salary.sql",
           "sha": "46fc2718a3472bc5fb232224bb6bb390498e01ac",
           "lastSyncedAt": "2026-11-28T06:03:28.924Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "608",
+      "title": "Tree Node",
+      "slug": "tree-node",
+      "problemName": "0608-tree-node",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/tree-node/",
+      "folderPath": "https:/github.com/Vamshireddyboina/leetcode_life/0608-tree-node/",
+      "readmePath": "https:/github.com/Vamshireddyboina/leetcode_life/0608-tree-node/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "0608-tree-node.sql",
+          "path": "https:/github.com/Vamshireddyboina/leetcode_life/0608-tree-node/0608-tree-node.sql",
+          "sha": "7bf37e459f0ec5ceec4ddc48097d84600a6ddeca",
+          "lastSyncedAt": "2026-11-28T06:04:24.500Z"
         }
       ]
     },
