@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "dynamic-programming",
+    "name": "Dynamic Programming",
+    "tagId": "13"
+  },
+  "updatedAt": "2026-11-28T06:33:23.094Z",
+  "problems": [
+    {
+      "frontendId": "42",
+      "title": "Trapping Rain Water",
+      "slug": "trapping-rain-water",
+      "problemName": "0042-trapping-rain-water",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/trapping-rain-water/",
+      "folderPath": "https:/github.com/Vamshireddyboina/leetcode_life/0042-trapping-rain-water/",
+      "readmePath": "https:/github.com/Vamshireddyboina/leetcode_life/0042-trapping-rain-water/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0042-trapping-rain-water.py",
+          "path": "https:/github.com/Vamshireddyboina/leetcode_life/0042-trapping-rain-water/0042-trapping-rain-water.py",
+          "sha": "44665a9a44b2b43ca4d929ff557090eeca5f627f",
+          "lastSyncedAt": "2026-11-28T06:33:23.094Z"
+        }
+      ]
+    }
+  ]
+}
