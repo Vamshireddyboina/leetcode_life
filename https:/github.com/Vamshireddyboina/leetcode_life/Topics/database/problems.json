@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-11-28T06:05:11.408Z",
+  "updatedAt": "2026-11-28T06:05:22.047Z",
   "problems": [
     {
       "frontendId": "175",
@@ -324,6 +324,26 @@
           "path": "https:/github.com/Vamshireddyboina/leetcode_life/1484-group-sold-products-by-the-date/1484-group-sold-products-by-the-date.sql",
           "sha": "1dd700499172aee239c72f17e7e7da43a604de08",
           "lastSyncedAt": "2026-11-28T06:04:30.775Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1527",
+      "title": "Patients With a Condition",
+      "slug": "patients-with-a-condition",
+      "problemName": "1527-patients-with-a-condition",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/patients-with-a-condition/",
+      "folderPath": "https:/github.com/Vamshireddyboina/leetcode_life/1527-patients-with-a-condition/",
+      "readmePath": "https:/github.com/Vamshireddyboina/leetcode_life/1527-patients-with-a-condition/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "1527-patients-with-a-condition.sql",
+          "path": "https:/github.com/Vamshireddyboina/leetcode_life/1527-patients-with-a-condition/1527-patients-with-a-condition.sql",
+          "sha": "30348a212532754a52f504a5cc0997c9358cbd39",
+          "lastSyncedAt": "2026-11-28T06:05:22.047Z"
         }
       ]
     }
