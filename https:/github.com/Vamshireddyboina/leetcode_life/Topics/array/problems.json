@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "array",
+    "name": "Array",
+    "tagId": "5"
+  },
+  "updatedAt": "2026-11-28T06:01:14.375Z",
+  "problems": [
+    {
+      "frontendId": "167",
+      "title": "Two Sum II - Input Array Is Sorted",
+      "slug": "two-sum-ii-input-array-is-sorted",
+      "problemName": "0167-two-sum-ii-input-array-is-sorted",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/",
+      "folderPath": "https:/github.com/Vamshireddyboina/leetcode_life/0167-two-sum-ii-input-array-is-sorted/",
+      "readmePath": "https:/github.com/Vamshireddyboina/leetcode_life/0167-two-sum-ii-input-array-is-sorted/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0167-two-sum-ii-input-array-is-sorted.py",
+          "path": "https:/github.com/Vamshireddyboina/leetcode_life/0167-two-sum-ii-input-array-is-sorted/0167-two-sum-ii-input-array-is-sorted.py",
+          "sha": "1b39a50be9d3d36c22529f688d06c952b2c74c6e",
+          "lastSyncedAt": "2026-11-28T06:01:14.375Z"
+        }
+      ]
+    }
+  ]
+}
