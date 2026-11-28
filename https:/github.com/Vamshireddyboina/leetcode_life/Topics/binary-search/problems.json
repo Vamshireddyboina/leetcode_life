@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-11-28T06:01:14.375Z",
+  "updatedAt": "2026-11-28T06:02:02.826Z",
   "problems": [
     {
       "frontendId": "167",
@@ -24,6 +24,26 @@
           "path": "https:/github.com/Vamshireddyboina/leetcode_life/0167-two-sum-ii-input-array-is-sorted/0167-two-sum-ii-input-array-is-sorted.py",
           "sha": "1b39a50be9d3d36c22529f688d06c952b2c74c6e",
           "lastSyncedAt": "2026-11-28T06:01:14.375Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "349",
+      "title": "Intersection of Two Arrays",
+      "slug": "intersection-of-two-arrays",
+      "problemName": "0349-intersection-of-two-arrays",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/intersection-of-two-arrays/",
+      "folderPath": "https:/github.com/Vamshireddyboina/leetcode_life/0349-intersection-of-two-arrays/",
+      "readmePath": "https:/github.com/Vamshireddyboina/leetcode_life/0349-intersection-of-two-arrays/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0349-intersection-of-two-arrays.py",
+          "path": "https:/github.com/Vamshireddyboina/leetcode_life/0349-intersection-of-two-arrays/0349-intersection-of-two-arrays.py",
+          "sha": "2fc1e6999304f7afdb6ac430018e909e6ab52597",
+          "lastSyncedAt": "2026-11-28T06:02:02.826Z"
         }
       ]
     }
