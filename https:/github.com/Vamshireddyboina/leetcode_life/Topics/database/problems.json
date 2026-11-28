@@ -5,8 +5,28 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-11-28T06:03:28.924Z",
+  "updatedAt": "2026-11-28T06:03:33.740Z",
   "problems": [
+    {
+      "frontendId": "175",
+      "title": "Combine Two Tables",
+      "slug": "combine-two-tables",
+      "problemName": "0175-combine-two-tables",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/combine-two-tables/",
+      "folderPath": "https:/github.com/Vamshireddyboina/leetcode_life/0175-combine-two-tables/",
+      "readmePath": "https:/github.com/Vamshireddyboina/leetcode_life/0175-combine-two-tables/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "0175-combine-two-tables.sql",
+          "path": "https:/github.com/Vamshireddyboina/leetcode_life/0175-combine-two-tables/0175-combine-two-tables.sql",
+          "sha": "ce20ba064b8e3e173911eeb36cf50bc2f0f2e5af",
+          "lastSyncedAt": "2026-11-28T06:03:33.740Z"
+        }
+      ]
+    },
     {
       "frontendId": "181",
       "title": "Employees Earning More Than Their Managers",
