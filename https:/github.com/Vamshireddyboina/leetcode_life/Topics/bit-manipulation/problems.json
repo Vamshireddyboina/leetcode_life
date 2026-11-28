@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "bit-manipulation",
+    "name": "Bit Manipulation",
+    "tagId": "19"
+  },
+  "updatedAt": "2026-11-28T06:54:25.332Z",
+  "problems": [
+    {
+      "frontendId": "136",
+      "title": "Single Number",
+      "slug": "single-number",
+      "problemName": "0136-single-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/single-number/",
+      "folderPath": "https:/github.com/Vamshireddyboina/leetcode_life/0136-single-number/",
+      "readmePath": "https:/github.com/Vamshireddyboina/leetcode_life/0136-single-number/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0136-single-number.py",
+          "path": "https:/github.com/Vamshireddyboina/leetcode_life/0136-single-number/0136-single-number.py",
+          "sha": "113994a6f14edb4220c668cc55c3cb2fcc06521c",
+          "lastSyncedAt": "2026-11-28T06:54:25.332Z"
+        }
+      ]
+    }
+  ]
+}
