@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-28T06:24:23.442Z",
+  "updatedAt": "2026-11-28T06:33:23.094Z",
   "problems": [
     {
       "frontendId": "1",
@@ -64,6 +64,26 @@
           "path": "https:/github.com/Vamshireddyboina/leetcode_life/0026-remove-duplicates-from-sorted-array/0026-remove-duplicates-from-sorted-array.py",
           "sha": "2ffb07fbf8f3a3355e25c2e617260b8c269dad2f",
           "lastSyncedAt": "2026-11-28T06:01:39.966Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "42",
+      "title": "Trapping Rain Water",
+      "slug": "trapping-rain-water",
+      "problemName": "0042-trapping-rain-water",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/trapping-rain-water/",
+      "folderPath": "https:/github.com/Vamshireddyboina/leetcode_life/0042-trapping-rain-water/",
+      "readmePath": "https:/github.com/Vamshireddyboina/leetcode_life/0042-trapping-rain-water/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0042-trapping-rain-water.py",
+          "path": "https:/github.com/Vamshireddyboina/leetcode_life/0042-trapping-rain-water/0042-trapping-rain-water.py",
+          "sha": "44665a9a44b2b43ca4d929ff557090eeca5f627f",
+          "lastSyncedAt": "2026-11-28T06:33:23.094Z"
         }
       ]
     },
