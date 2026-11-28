@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-11-28T06:01:39.966Z",
+  "updatedAt": "2026-11-28T06:01:47.366Z",
   "problems": [
     {
       "frontendId": "26",
@@ -44,6 +44,26 @@
           "path": "https:/github.com/Vamshireddyboina/leetcode_life/0167-two-sum-ii-input-array-is-sorted/0167-two-sum-ii-input-array-is-sorted.py",
           "sha": "1b39a50be9d3d36c22529f688d06c952b2c74c6e",
           "lastSyncedAt": "2026-11-28T06:01:14.375Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "283",
+      "title": "Move Zeroes",
+      "slug": "move-zeroes",
+      "problemName": "0283-move-zeroes",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/move-zeroes/",
+      "folderPath": "https:/github.com/Vamshireddyboina/leetcode_life/0283-move-zeroes/",
+      "readmePath": "https:/github.com/Vamshireddyboina/leetcode_life/0283-move-zeroes/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0283-move-zeroes.py",
+          "path": "https:/github.com/Vamshireddyboina/leetcode_life/0283-move-zeroes/0283-move-zeroes.py",
+          "sha": "ba27f68734b2b0cb18ed2a66916079495bf6073e",
+          "lastSyncedAt": "2026-11-28T06:01:47.366Z"
         }
       ]
     },
