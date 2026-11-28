@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "math",
+    "name": "Math",
+    "tagId": "8"
+  },
+  "updatedAt": "2026-11-28T06:01:03.204Z",
+  "problems": [
+    {
+      "frontendId": "50",
+      "title": "Pow(x, n)",
+      "slug": "powx-n",
+      "problemName": "0050-powx-n",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/powx-n/",
+      "folderPath": "https:/github.com/Vamshireddyboina/leetcode_life/0050-powx-n/",
+      "readmePath": "https:/github.com/Vamshireddyboina/leetcode_life/0050-powx-n/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0050-powx-n.py",
+          "path": "https:/github.com/Vamshireddyboina/leetcode_life/0050-powx-n/0050-powx-n.py",
+          "sha": "7231a976491600128df0d1d7beef6baf4c5493fb",
+          "lastSyncedAt": "2026-11-28T06:01:03.204Z"
+        }
+      ]
+    }
+  ]
+}
