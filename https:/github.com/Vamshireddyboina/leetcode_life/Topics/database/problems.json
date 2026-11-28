@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-11-28T06:03:33.740Z",
+  "updatedAt": "2026-11-28T06:04:14.084Z",
   "problems": [
     {
       "frontendId": "175",
@@ -24,6 +24,26 @@
           "path": "https:/github.com/Vamshireddyboina/leetcode_life/0175-combine-two-tables/0175-combine-two-tables.sql",
           "sha": "ce20ba064b8e3e173911eeb36cf50bc2f0f2e5af",
           "lastSyncedAt": "2026-11-28T06:03:33.740Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "178",
+      "title": "Rank Scores",
+      "slug": "rank-scores",
+      "problemName": "0178-rank-scores",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/rank-scores/",
+      "folderPath": "https:/github.com/Vamshireddyboina/leetcode_life/0178-rank-scores/",
+      "readmePath": "https:/github.com/Vamshireddyboina/leetcode_life/0178-rank-scores/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "0178-rank-scores.sql",
+          "path": "https:/github.com/Vamshireddyboina/leetcode_life/0178-rank-scores/0178-rank-scores.sql",
+          "sha": "3a0c1e77487a7f8b9ed80ec0119e71022c4acbb5",
+          "lastSyncedAt": "2026-11-28T06:04:14.084Z"
         }
       ]
     },
