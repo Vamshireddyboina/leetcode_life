@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-28T06:01:47.366Z",
+  "updatedAt": "2026-11-28T06:02:02.826Z",
   "problems": [
     {
       "frontendId": "26",
@@ -64,6 +64,26 @@
           "path": "https:/github.com/Vamshireddyboina/leetcode_life/0283-move-zeroes/0283-move-zeroes.py",
           "sha": "ba27f68734b2b0cb18ed2a66916079495bf6073e",
           "lastSyncedAt": "2026-11-28T06:01:47.366Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "349",
+      "title": "Intersection of Two Arrays",
+      "slug": "intersection-of-two-arrays",
+      "problemName": "0349-intersection-of-two-arrays",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/intersection-of-two-arrays/",
+      "folderPath": "https:/github.com/Vamshireddyboina/leetcode_life/0349-intersection-of-two-arrays/",
+      "readmePath": "https:/github.com/Vamshireddyboina/leetcode_life/0349-intersection-of-two-arrays/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0349-intersection-of-two-arrays.py",
+          "path": "https:/github.com/Vamshireddyboina/leetcode_life/0349-intersection-of-two-arrays/0349-intersection-of-two-arrays.py",
+          "sha": "2fc1e6999304f7afdb6ac430018e909e6ab52597",
+          "lastSyncedAt": "2026-11-28T06:02:02.826Z"
         }
       ]
     },
