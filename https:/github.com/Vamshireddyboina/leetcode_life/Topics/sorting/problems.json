@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "sorting",
+    "name": "Sorting",
+    "tagId": "61049"
+  },
+  "updatedAt": "2026-11-28T06:01:28.810Z",
+  "problems": [
+    {
+      "frontendId": "977",
+      "title": "Squares of a Sorted Array",
+      "slug": "squares-of-a-sorted-array",
+      "problemName": "0977-squares-of-a-sorted-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/squares-of-a-sorted-array/",
+      "folderPath": "https:/github.com/Vamshireddyboina/leetcode_life/0977-squares-of-a-sorted-array/",
+      "readmePath": "https:/github.com/Vamshireddyboina/leetcode_life/0977-squares-of-a-sorted-array/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0977-squares-of-a-sorted-array.py",
+          "path": "https:/github.com/Vamshireddyboina/leetcode_life/0977-squares-of-a-sorted-array/0977-squares-of-a-sorted-array.py",
+          "sha": "ba1527bd775b9eb9e4302d1ad6be9145047e7bcf",
+          "lastSyncedAt": "2026-11-28T06:01:28.810Z"
+        }
+      ]
+    }
+  ]
+}
