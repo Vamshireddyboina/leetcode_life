@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 38 | 28 | 10 | 0 |
+| 39 | 28 | 10 | 1 |
 
 ## Activity
 
@@ -27,15 +27,15 @@ Contains topicwise list of solved problems.
 | 2026-11-19 | 3 |
 | 2026-11-23 | 4 |
 | 2026-11-25 | 1 |
-| 2026-11-28 | 1 |
+| 2026-11-28 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Database | 20 | 53% |
-| Array | 13 | 34% |
-| Two Pointers | 8 | 21% |
+| Database | 20 | 51% |
+| Array | 14 | 36% |
+| Two Pointers | 9 | 23% |
 | Hash Table | 7 | 18% |
 | Sorting | 7 | 18% |
 | Math | 3 | 8% |
@@ -48,7 +48,7 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 13 |
+| [Array](Topics/array/) | 14 |
 | [Binary Search](Topics/binary-search/) | 2 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Bubble Sort](Topics/bubble-sort/) | 2 |
@@ -56,12 +56,15 @@ Contains topicwise list of solved problems.
 | [Counting Sort](Topics/counting-sort/) | 1 |
 | [Database](Topics/database/) | 20 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 1 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 1 |
 | [Greedy](Topics/greedy/) | 1 |
 | [Hash Table](Topics/hash-table/) | 7 |
 | [Math](Topics/math/) | 3 |
+| [Monotonic Stack](Topics/monotonic-stack/) | 1 |
 | [Quicksort](Topics/quicksort/) | 1 |
 | [Recursion](Topics/recursion/) | 1 |
 | [Sorting](Topics/sorting/) | 7 |
+| [Stack](Topics/stack/) | 1 |
 | [String](Topics/string/) | 3 |
-| [Two Pointers](Topics/two-pointers/) | 8 |
+| [Two Pointers](Topics/two-pointers/) | 9 |
 <!---LeetHub Summary End-->
