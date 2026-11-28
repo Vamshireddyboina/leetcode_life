@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-28T06:02:15.281Z",
+  "updatedAt": "2026-11-28T06:02:27.896Z",
   "problems": [
     {
       "frontendId": "26",
@@ -44,6 +44,26 @@
           "path": "https:/github.com/Vamshireddyboina/leetcode_life/0167-two-sum-ii-input-array-is-sorted/0167-two-sum-ii-input-array-is-sorted.py",
           "sha": "1b39a50be9d3d36c22529f688d06c952b2c74c6e",
           "lastSyncedAt": "2026-11-28T06:01:14.375Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "169",
+      "title": "Majority Element",
+      "slug": "majority-element",
+      "problemName": "0169-majority-element",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/majority-element/",
+      "folderPath": "https:/github.com/Vamshireddyboina/leetcode_life/0169-majority-element/",
+      "readmePath": "https:/github.com/Vamshireddyboina/leetcode_life/0169-majority-element/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0169-majority-element.py",
+          "path": "https:/github.com/Vamshireddyboina/leetcode_life/0169-majority-element/0169-majority-element.py",
+          "sha": "d6318454c1886886287c03e831fbbcf527f88e50",
+          "lastSyncedAt": "2026-11-28T06:02:27.896Z"
         }
       ]
     },
