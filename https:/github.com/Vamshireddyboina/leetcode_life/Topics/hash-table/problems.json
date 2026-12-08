@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-11-28T06:04:06.202Z",
+  "updatedAt": "2026-12-08T15:33:23.384Z",
   "problems": [
     {
       "frontendId": "1",
@@ -124,6 +124,26 @@
           "path": "https:/github.com/Vamshireddyboina/leetcode_life/0500-keyboard-row/0500-keyboard-row.py",
           "sha": "d4ad4efa3be5b49b1d7f4e3e7883b75c15dcff73",
           "lastSyncedAt": "2026-11-28T06:03:48.174Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "904",
+      "title": "Fruit Into Baskets",
+      "slug": "fruit-into-baskets",
+      "problemName": "0904-fruit-into-baskets",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/fruit-into-baskets/",
+      "folderPath": "https:/github.com/Vamshireddyboina/leetcode_life/0904-fruit-into-baskets/",
+      "readmePath": "https:/github.com/Vamshireddyboina/leetcode_life/0904-fruit-into-baskets/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0904-fruit-into-baskets.py",
+          "path": "https:/github.com/Vamshireddyboina/leetcode_life/0904-fruit-into-baskets/0904-fruit-into-baskets.py",
+          "sha": "e5b762c345aa00ce55a589a822f5bbc029ce16f6",
+          "lastSyncedAt": "2026-12-08T15:33:23.384Z"
         }
       ]
     },
