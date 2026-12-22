@@ -5,8 +5,28 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-11-28T06:02:27.896Z",
+  "updatedAt": "2026-12-22T15:11:09.724Z",
   "problems": [
+    {
+      "frontendId": "53",
+      "title": "Maximum Subarray",
+      "slug": "maximum-subarray",
+      "problemName": "0053-maximum-subarray",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-subarray/",
+      "folderPath": "https:/github.com/Vamshireddyboina/leetcode_life/0053-maximum-subarray/",
+      "readmePath": "https:/github.com/Vamshireddyboina/leetcode_life/0053-maximum-subarray/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0053-maximum-subarray.py",
+          "path": "https:/github.com/Vamshireddyboina/leetcode_life/0053-maximum-subarray/0053-maximum-subarray.py",
+          "sha": "ab495b0b6249f0483a37ca102d662491c5160b3f",
+          "lastSyncedAt": "2026-12-22T15:11:09.724Z"
+        }
+      ]
+    },
     {
       "frontendId": "169",
       "title": "Majority Element",
