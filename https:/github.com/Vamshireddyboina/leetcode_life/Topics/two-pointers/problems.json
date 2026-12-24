@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-11-28T06:33:23.094Z",
+  "updatedAt": "2026-12-24T07:20:12.014Z",
   "problems": [
     {
       "frontendId": "11",
@@ -164,6 +164,26 @@
           "path": "https:/github.com/Vamshireddyboina/leetcode_life/0349-intersection-of-two-arrays/0349-intersection-of-two-arrays.py",
           "sha": "2fc1e6999304f7afdb6ac430018e909e6ab52597",
           "lastSyncedAt": "2026-11-28T06:02:02.826Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "881",
+      "title": "Boats to Save People",
+      "slug": "boats-to-save-people",
+      "problemName": "0881-boats-to-save-people",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/boats-to-save-people/",
+      "folderPath": "https:/github.com/Vamshireddyboina/leetcode_life/0881-boats-to-save-people/",
+      "readmePath": "https:/github.com/Vamshireddyboina/leetcode_life/0881-boats-to-save-people/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0881-boats-to-save-people.py",
+          "path": "https:/github.com/Vamshireddyboina/leetcode_life/0881-boats-to-save-people/0881-boats-to-save-people.py",
+          "sha": "cb56ee26cbaf71ea1e97b59f37c572de9693abde",
+          "lastSyncedAt": "2026-12-24T07:20:12.014Z"
         }
       ]
     },
