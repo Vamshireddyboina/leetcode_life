@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 43 | 30 | 12 | 1 |
+| 44 | 30 | 13 | 1 |
 
 ## Activity
 
@@ -28,17 +28,17 @@ Contains topicwise list of solved problems.
 | 2026-11-28 | 3 |
 | 2026-12-08 | 1 |
 | 2026-12-22 | 1 |
-| 2026-12-24 | 1 |
+| 2026-12-24 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Database | 20 | 47% |
-| Array | 17 | 40% |
-| Two Pointers | 9 | 21% |
-| Hash Table | 8 | 19% |
-| Sorting | 7 | 16% |
+| Database | 20 | 45% |
+| Array | 18 | 41% |
+| Two Pointers | 10 | 23% |
+| Hash Table | 8 | 18% |
+| Sorting | 8 | 18% |
 | String | 4 | 9% |
 | Math | 3 | 7% |
 | Binary Search | 2 | 5% |
@@ -49,7 +49,7 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 17 |
+| [Array](Topics/array/) | 18 |
 | [Binary Search](Topics/binary-search/) | 2 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 1 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
@@ -59,7 +59,7 @@ Contains topicwise list of solved problems.
 | [Database](Topics/database/) | 20 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 2 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 2 |
-| [Greedy](Topics/greedy/) | 1 |
+| [Greedy](Topics/greedy/) | 2 |
 | [Hash Table](Topics/hash-table/) | 8 |
 | [Math](Topics/math/) | 3 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 1 |
@@ -67,8 +67,9 @@ Contains topicwise list of solved problems.
 | [Recursion](Topics/recursion/) | 1 |
 | [Simulation](Topics/simulation/) | 1 |
 | [Sliding Window](Topics/sliding-window/) | 1 |
-| [Sorting](Topics/sorting/) | 7 |
+| [Sorting](Topics/sorting/) | 8 |
 | [Stack](Topics/stack/) | 1 |
 | [String](Topics/string/) | 4 |
-| [Two Pointers](Topics/two-pointers/) | 9 |
+| [Timsort](Topics/timsort/) | 1 |
+| [Two Pointers](Topics/two-pointers/) | 10 |
 <!---LeetHub Summary End-->
