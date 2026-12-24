@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-22T15:11:09.724Z",
+  "updatedAt": "2026-12-24T07:20:12.014Z",
   "problems": [
     {
       "frontendId": "1",
@@ -264,6 +264,26 @@
           "path": "https:/github.com/Vamshireddyboina/leetcode_life/0500-keyboard-row/0500-keyboard-row.py",
           "sha": "d4ad4efa3be5b49b1d7f4e3e7883b75c15dcff73",
           "lastSyncedAt": "2026-11-28T06:03:48.174Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "881",
+      "title": "Boats to Save People",
+      "slug": "boats-to-save-people",
+      "problemName": "0881-boats-to-save-people",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/boats-to-save-people/",
+      "folderPath": "https:/github.com/Vamshireddyboina/leetcode_life/0881-boats-to-save-people/",
+      "readmePath": "https:/github.com/Vamshireddyboina/leetcode_life/0881-boats-to-save-people/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0881-boats-to-save-people.py",
+          "path": "https:/github.com/Vamshireddyboina/leetcode_life/0881-boats-to-save-people/0881-boats-to-save-people.py",
+          "sha": "cb56ee26cbaf71ea1e97b59f37c572de9693abde",
+          "lastSyncedAt": "2026-12-24T07:20:12.014Z"
         }
       ]
     },
