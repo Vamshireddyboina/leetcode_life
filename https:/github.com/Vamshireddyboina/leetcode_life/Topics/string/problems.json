@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-11-28T06:04:06.202Z",
+  "updatedAt": "2026-12-24T06:47:35.361Z",
   "problems": [
     {
       "frontendId": "125",
@@ -64,6 +64,26 @@
           "path": "https:/github.com/Vamshireddyboina/leetcode_life/0500-keyboard-row/0500-keyboard-row.py",
           "sha": "d4ad4efa3be5b49b1d7f4e3e7883b75c15dcff73",
           "lastSyncedAt": "2026-11-28T06:03:48.174Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2243",
+      "title": "Calculate Digit Sum of a String",
+      "slug": "calculate-digit-sum-of-a-string",
+      "problemName": "2243-calculate-digit-sum-of-a-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/calculate-digit-sum-of-a-string/",
+      "folderPath": "https:/github.com/Vamshireddyboina/leetcode_life/2243-calculate-digit-sum-of-a-string/",
+      "readmePath": "https:/github.com/Vamshireddyboina/leetcode_life/2243-calculate-digit-sum-of-a-string/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2243-calculate-digit-sum-of-a-string.py",
+          "path": "https:/github.com/Vamshireddyboina/leetcode_life/2243-calculate-digit-sum-of-a-string/2243-calculate-digit-sum-of-a-string.py",
+          "sha": "a5f945120b79d2ad067a4cb5f084d7ec715fd481",
+          "lastSyncedAt": "2026-12-24T06:47:35.361Z"
         }
       ]
     }
